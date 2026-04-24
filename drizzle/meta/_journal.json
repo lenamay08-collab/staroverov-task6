@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1777054082853,
+      "tag": "0000_petite_cammi",
+      "breakpoints": true
+    }
+  ]
+}
